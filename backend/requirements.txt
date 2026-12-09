@@ -1,7 +1,7 @@
 fastapi
-sqlalchemy>=2.1.8
+sqlalchemy>=2.1.10
 pydantic>=2.14.4
-sqlalchemy>=2.1.9
+sqlalchemy>=2.1.10
 pydantic>=2.14.3
 uvicorn
 python-dotenv
